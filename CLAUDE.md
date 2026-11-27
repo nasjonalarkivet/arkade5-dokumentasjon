@@ -38,16 +38,13 @@ does not work from WSL/Linux — create a fresh venv if needed.
 
 ## Git workflow
 
-`develop` is the working branch. `main` is the mainline: each Arkade release
+`develop` is the working branch. `main` is the mainline and GitHub's default
+branch: each Arkade release
 reaches it through a pull request from `develop` titled "Update documentation
 for Arkade 5 version X.Y.Z", merged with a merge commit (the only method the
 repository ruleset on `main` allows). The merge commit is tagged `X.Y.Z` (no
 `v` prefix), and new tags must be activated by hand in Read the Docs. Read the
 Docs builds `latest` from `main`.
-
-`master` is frozen. It is still GitHub's default branch because only
-Nasjonalarkivet's organization admins can change that, and their ruleset
-protects whichever branch is the default.
 
 Commits in a release carry the Jira key of the release-preparation issue
 (e.g. "Forberede utgivelse av Arkade X.Y.Z") as the message body.
